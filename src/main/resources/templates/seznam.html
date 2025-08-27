@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Seznam osob</title>
+</head>
+<body>
+<h1>Seznam osob</h1>
+<a href="/nova">Přidat osobu</a>
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Jméno</th>
+        <th>Příjmení</th>
+    </tr>
+    <tr th:each="osoba : ${osoby}">
+        <td th:text="${osoba.id}">1</td>
+        <td th:text="${osoba.jmeno}">Jan</td>
+        <td th:text="${osoba.prijmeni}">Novák</td>
+    </tr>
+</table>
+</body>
+</html>

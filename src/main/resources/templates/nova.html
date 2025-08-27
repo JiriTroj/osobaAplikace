@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Nová osoba</title>
+</head>
+<body>
+<h1>Nová osoba</h1>
+<form th:action="@{/ulozit}" th:object="${osoba}" method="post">
+    Jméno: <input type="text" th:field="*{jmeno}" /><br/>
+    Příjmení: <input type="text" th:field="*{prijmeni}" /><br/>
+    <button type="submit">Uložit</button>
+</form>
+</body>
+</html>
